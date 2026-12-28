@@ -10,3 +10,6 @@
 | River-Indie-F-Short-26-Sec.mp4 | 26.4 s |
 
 Yeh pehle round ke versions hain (28 Dec 2026, final edit se pehle ke).
+
+## Credits
+Fortuner photo: オーバードライブ83 / Wikimedia Commons, CC BY-SA 4.0 (background removed)
